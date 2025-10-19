@@ -1,0 +1,46 @@
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 24px 32px 12px 32px;
+  border-bottom: 1px solid #e5e7eb;
+}
+.header-left h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #3b82f6;
+}
+.header-left span {
+  color: #6b7280;
+  font-size: 1rem;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.user-icon {
+  font-size: 1.7rem;
+  color: #6366f1;
+}
+.user-name {
+  font-weight: 500;
+  color: #374151;
+}
+.role.admin {
+  background: #ede9fe;
+  color: #7c3aed;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+.logout-btn {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 6px 16px;
+  color: #ef4444;
+  cursor: pointer;
+  font-weight: 500;
+}

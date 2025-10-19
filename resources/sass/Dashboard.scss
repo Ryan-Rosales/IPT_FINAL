@@ -1,0 +1,191 @@
+.dashboard-container {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 24px 32px 12px 32px;
+  border-bottom: 1px solid #e5e7eb;
+}
+.dashboard-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #3b82f6;
+}
+.dashboard-header span {
+  color: #6b7280;
+  font-size: 1rem;
+}
+.dashboard-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.dashboard-user .role {
+  background: #ede9fe;
+  color: #7c3aed;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+.dashboard-user .admin {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+.logout-btn {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 6px 16px;
+  color: #ef4444;
+  cursor: pointer;
+  font-weight: 500;
+}
+.dashboard-welcome {
+  margin: 32px 0 16px 0;
+}
+.dashboard-welcome h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #374151;
+}
+.dashboard-status {
+  margin-top: 8px;
+  display: flex;
+  gap: 12px;
+}
+.badge {
+  padding: 2px 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.badge.admin {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+.badge.active {
+  background: #dcfce7;
+  color: #22c55e;
+}
+.dashboard-cards {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 140px;
+}
+.card-icon {
+  font-size: 2rem;
+  margin-bottom: 8px;
+  color: #6366f1;
+}
+.card span {
+  color: #6b7280;
+  font-size: 1rem;
+}
+.card h4 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #374151;
+}
+.dashboard-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.dashboard-tabs button {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px 18px;
+  color: #6366f1;
+  font-weight: 500;
+  cursor: pointer;
+}
+.dashboard-tabs .active {
+  background: #6366f1;
+  color: #fff;
+}
+.dashboard-table-section {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 24px;
+}
+.dashboard-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.add-btn {
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.dashboard-search {
+  margin-bottom: 12px;
+}
+.dashboard-search input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 1rem;
+}
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.dashboard-table th, .dashboard-table td {
+  padding: 10px 8px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+.dashboard-table th {
+  color: #6366f1;
+  font-weight: 600;
+}
+.dashboard-table td {
+  color: #374151;
+}
+.status.active {
+  background: #dcfce7;
+  color: #22c55e;
+  padding: 2px 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.action-btn {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 4px 10px;
+  margin-right: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.action-btn.edit {
+  color: #6366f1;
+}
+.action-btn.delete {
+  color: #ef4444;
+}
